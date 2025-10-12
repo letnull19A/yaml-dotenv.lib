@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",            // современный JS
+    "module": "ESNext",            // ES-модули, чтобы Vitest понял import/export
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "types": ["vitest/globals"]     // для глобальных describe/it/expect
+  },
+  "include": ["src", "tests", "vitest.config.ts"]
+}
+

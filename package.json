@@ -1,0 +1,24 @@
+{
+  "name": "yaml-dotenv",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest run watch",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": ["yaml", "yml", "yaml+env", "dotenv", "typescript", "vitest"],
+  "author": "letnull19A",
+  "license": "MIT",
+  "packageManager": "pnpm@10.18.0",
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "esbuild": "^0.25.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

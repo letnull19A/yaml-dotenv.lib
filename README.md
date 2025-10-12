@@ -1,5 +1,10 @@
 # yaml-dotenv
 
+[![npm version](https://img.shields.io/npm/v/yaml-dotenv.svg)](https://www.npmjs.com/package/yaml-dotenv)
+[![npm downloads](https://img.shields.io/npm/dm/yaml-dotenv.svg)](https://www.npmjs.com/package/yaml-dotenv)
+[![CI](https://github.com/letnull19A/yaml-dotenv/actions/workflows/ci.yml/badge.svg)](https://github.com/letnull19A/yaml-dotenv/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 Библиотека для замены переменных окружения в YAML-конфигурации. Позволяет использовать переменные окружения в YAML файлах с синтаксисом `${VAR_NAME}` и поддержкой значений по умолчанию `${VAR_NAME:-default}`.
 
 ## 📦 Установка

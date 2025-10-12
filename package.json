@@ -2,17 +2,51 @@
   "name": "yaml-dotenv",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
-  "main": "./build/index.js",
+  "description": "Библиотека для замены переменных окружения в YAML-конфигурации",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
   "scripts": {
     "build": "tsc",
     "test": "vitest run",
     "test:watch": "vitest run watch",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "pnpm test && pnpm build"
   },
-  "keywords": ["yaml", "yml", "yaml+env", "dotenv", "typescript", "vitest"],
+  "keywords": [
+    "yaml",
+    "yml",
+    "yaml+env",
+    "dotenv",
+    "environment",
+    "variables",
+    "config",
+    "configuration",
+    "typescript",
+    "vitest"
+  ],
   "author": "letnull19A",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letnull19A/yaml-dotenv.git"
+  },
+  "bugs": {
+    "url": "https://github.com/letnull19A/yaml-dotenv/issues"
+  },
+  "homepage": "https://github.com/letnull19A/yaml-dotenv#readme",
   "packageManager": "pnpm@10.18.0",
   "devDependencies": {
     "@types/node": "^24.7.1",
